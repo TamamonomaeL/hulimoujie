@@ -1,6 +1,7 @@
 {
   "name": "hulimoujie",
   "version": "1.0.0",
+  "type": "module",
   "description": "狐狸魔界 - 个人IT知识库",
   "scripts": {
     "docs:dev": "vitepress dev docs",
